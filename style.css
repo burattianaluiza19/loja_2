@@ -1,0 +1,136 @@
+footer{
+    background-color: azure;
+    grid-area: pe;
+}
+
+@media only screen and (max-width: 850px){
+    body{
+        display:grid;
+        grid-template-areas:
+        "braco"
+        "corpo"
+        "pe";
+        grid-template-rows: 100px 500px auto 100px;
+        grid-template-columns: auto;
+    }
+    
+}
+
+@media only screen and (max-width: 450px){
+    body{
+        display: grid;
+        grid-template-areas:
+        "cabeca"
+        "braco"
+        "corpo"
+        "pe";
+        grid-template-rows: 100px 500px 100px;
+        grid-template-columns: auto;
+
+    }
+    aside{
+        display: none;
+
+    }
+    
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 50px;
+    align-items: center;
+    border: chartreuse 2px solid;
+    background-color: aqua;
+    width: 400px;
+    height: 650px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 10px;
+}
+
+.imagens_cinza{
+    width: 320px
+}
+
+.imagens_roxa{
+   width: 320px
+}
+
+.imagens_flare{
+   width: 320px;
+}
+
+.imagens_grande{
+   width: 320px;
+}
+
+.imagens_trio{
+   width: 320px;
+}
+
+.imagens_shorts{
+   width: 320px;
+}
+s
+.d_produto{
+    color: azure;
+    font-size: xx-large;
+}
+
+.p_produto{
+    color: cornflowerblue;
+    font-size: 40px;
+
+}
+
+.botao_produto{
+    font-size: 30px;
+    background-color: rgb(21, 37, 37);
+    width: 50%;
+    text-decoration: none;
+    height: 50%;
+    border-radius: 20px;
+    
+}
+body{
+    display:grid;
+    grid-template-areas: 
+    "cabeca cabeca"
+    "braco corpo"
+    "pe pe";
+    grid-template-rows: 100px auto 100px;
+    grid-template-columns: 400px auto;
+
+}
+
+header{
+    background-color: yellow;
+    grid-area: cabeca;
+
+}
+
+aside{
+    background-color: aquamarine;
+    grid-area: braco; 
+    
+}
+
+main{
+    background-color: blue;
+    grid-area: corpo;
+}
+
+.letra_botao{
+    display: block;
+    color: darkorange;
+    text-decoration: none;
+
+}
+
+.urso{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
